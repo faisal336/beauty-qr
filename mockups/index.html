@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>QR Menu Builder — Design Mockups</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'system-ui', 'sans-serif'],
+          display: ['"Space Grotesk"', 'Inter', 'sans-serif'],
+        },
+        colors: {
+          brand: {
+            50: '#fffbeb', 100: '#fef3c7', 200: '#fde68a', 300: '#fcd34d',
+            400: '#fbbf24', 500: '#f59e0b', 600: '#d97706', 700: '#b45309',
+            800: '#92400e', 900: '#78350f',
+          },
+        },
+        boxShadow: {
+          card: '0 1px 2px rgba(16,24,40,.04), 0 1px 3px rgba(16,24,40,.06)',
+          pop:  '0 20px 40px -16px rgba(16,24,40,.18), 0 4px 8px -4px rgba(16,24,40,.08)',
+        }
+      }
+    }
+  }
+</script>
+<style>
+  body { font-family: 'Inter', system-ui, sans-serif; }
+  .grid-bg {
+    background-image:
+      radial-gradient(circle at 20% 10%, rgba(253,186,116,.18), transparent 40%),
+      radial-gradient(circle at 80% 90%, rgba(253,230,138,.25), transparent 40%),
+      linear-gradient(to bottom, #fafaf9, #f5f5f4);
+  }
+</style>
+</head>
+<body class="grid-bg min-h-screen text-stone-900">
+
+<header class="max-w-6xl mx-auto px-6 pt-16 pb-10">
+  <div class="flex items-center gap-3 mb-8">
+    <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 grid place-items-center text-white shadow-pop">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v7M14 20h4"/></svg>
+    </div>
+    <div>
+      <div class="text-xs font-semibold tracking-widest text-brand-700 uppercase">QR Menu Builder</div>
+      <div class="text-sm text-stone-500">Design direction v1 — static mockups</div>
+    </div>
+  </div>
+  <h1 class="font-display text-4xl md:text-5xl font-bold tracking-tight leading-tight max-w-2xl">
+    A professional, mobile-first QR menu for Lahore restaurants.
+  </h1>
+  <p class="text-stone-600 mt-4 max-w-2xl">
+    Three screens to review the design direction. Warm, editorial, confident — Stripe-clean for owners, magazine-elegant for diners.
+  </p>
+</header>
+
+<main class="max-w-6xl mx-auto px-6 pb-24 grid md:grid-cols-3 gap-6">
+  <a href="public-menu.html" class="group bg-white rounded-2xl shadow-card ring-1 ring-stone-200/70 overflow-hidden hover:shadow-pop transition">
+    <div class="aspect-[4/3] bg-gradient-to-br from-stone-900 to-stone-700 relative overflow-hidden">
+      <div class="absolute inset-6 rounded-xl bg-white/95 shadow-pop flex flex-col">
+        <div class="h-10 bg-gradient-to-r from-brand-600 to-brand-800"></div>
+        <div class="flex-1 p-3 space-y-2">
+          <div class="h-2 rounded bg-stone-200 w-2/3"></div>
+          <div class="h-2 rounded bg-stone-100 w-1/2"></div>
+          <div class="grid grid-cols-2 gap-1 mt-2">
+            <div class="h-10 rounded bg-gradient-to-br from-brand-100 to-brand-200"></div>
+            <div class="h-10 rounded bg-stone-100"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="p-5">
+      <div class="text-xs font-semibold tracking-widest text-brand-700 uppercase">01 · Customer</div>
+      <h3 class="mt-1 font-display text-xl font-semibold">Public menu</h3>
+      <p class="text-sm text-stone-600 mt-1">The scan-to-view page. Mobile-first, Modern theme.</p>
+    </div>
+  </a>
+
+  <a href="dashboard.html" class="group bg-white rounded-2xl shadow-card ring-1 ring-stone-200/70 overflow-hidden hover:shadow-pop transition">
+    <div class="aspect-[4/3] bg-stone-50 relative overflow-hidden">
+      <div class="absolute inset-4 rounded-lg bg-white shadow-card ring-1 ring-stone-200 flex overflow-hidden">
+        <div class="w-1/4 bg-stone-900 p-2 space-y-1">
+          <div class="h-2 rounded bg-stone-700"></div>
+          <div class="h-2 rounded bg-stone-700 w-3/4"></div>
+          <div class="h-2 rounded bg-brand-500 w-2/3"></div>
+        </div>
+        <div class="flex-1 p-3 space-y-2">
+          <div class="grid grid-cols-3 gap-1">
+            <div class="h-8 rounded bg-stone-100"></div>
+            <div class="h-8 rounded bg-stone-100"></div>
+            <div class="h-8 rounded bg-brand-100"></div>
+          </div>
+          <div class="h-14 rounded bg-stone-100"></div>
+        </div>
+      </div>
+    </div>
+    <div class="p-5">
+      <div class="text-xs font-semibold tracking-widest text-brand-700 uppercase">02 · Owner</div>
+      <h3 class="mt-1 font-display text-xl font-semibold">Dashboard</h3>
+      <p class="text-sm text-stone-600 mt-1">Overview, stats, scan activity, quick actions.</p>
+    </div>
+  </a>
+
+  <a href="menu-builder.html" class="group bg-white rounded-2xl shadow-card ring-1 ring-stone-200/70 overflow-hidden hover:shadow-pop transition">
+    <div class="aspect-[4/3] bg-stone-50 relative overflow-hidden">
+      <div class="absolute inset-4 rounded-lg bg-white shadow-card ring-1 ring-stone-200 flex overflow-hidden">
+        <div class="w-1/4 bg-stone-900"></div>
+        <div class="w-1/3 border-r border-stone-200 p-2 space-y-1">
+          <div class="h-4 rounded bg-brand-100"></div>
+          <div class="h-4 rounded bg-stone-100"></div>
+          <div class="h-4 rounded bg-stone-100"></div>
+        </div>
+        <div class="flex-1 p-2 grid grid-cols-2 gap-1">
+          <div class="h-10 rounded bg-stone-100"></div>
+          <div class="h-10 rounded bg-stone-100"></div>
+          <div class="h-10 rounded bg-stone-100"></div>
+          <div class="h-10 rounded bg-brand-100"></div>
+        </div>
+      </div>
+    </div>
+    <div class="p-5">
+      <div class="text-xs font-semibold tracking-widest text-brand-700 uppercase">03 · Owner</div>
+      <h3 class="mt-1 font-display text-xl font-semibold">Menu builder</h3>
+      <p class="text-sm text-stone-600 mt-1">Categories + items, drag-drop, inline editing.</p>
+    </div>
+  </a>
+</main>
+
+<footer class="max-w-6xl mx-auto px-6 pb-16 text-sm text-stone-500">
+  <div class="border-t border-stone-200 pt-6 flex items-center justify-between">
+    <div>Mockups only — no code behind them yet.</div>
+    <div>Reply <span class="font-mono text-stone-800">ship it</span> to proceed to Phase 1 build.</div>
+  </div>
+</footer>
+
+</body>
+</html>
